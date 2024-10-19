@@ -8,7 +8,7 @@ If you would like to request that your Waliif Rider account and associated data 
 
 ## Steps for Requesting Account Deletion
 1. **Open the Waliif Rider App**: Tap on the Waliif Rider app icon on your mobile device to launch the application.
-2. **Navigate to the Menu**: In the app, go to the menu and select "Delete My Account."
+2. **Navigate to the Menu**: In the app, go to the menu and select "Delete."
 3. **Review Data to Be Removed**: You will see a list of the data that will be deleted. Please review this information carefully.
 4. **Click "Delete My Account"**: Confirm your intention to delete your account by clicking the "Delete My Account" button.
 5. **Press "Delete"**: To finalize the request, press the "Delete" button.
