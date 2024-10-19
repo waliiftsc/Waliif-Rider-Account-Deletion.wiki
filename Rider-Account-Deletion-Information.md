@@ -18,4 +18,6 @@ If you would like to request that your Waliif Rider account and associated data 
 - **Travel History**: All records of your past rides.
 - **Earnings (Bonuses)**: Any earned bonuses or incentives associated with your account.
 
-> **Note**: Once you request account deletion, this process is permanent, and your data cannot be recovered. If you have any questions or need further assistance, you can contact our support team via email: [waliiftrsc@gmail.com](mailto:waliiftrsc@gmail.com) or call 7071.
+## Need Help?
+
+If you have any questions or need assistance with the account deletion process, please reach out to our support team at [waliiftrsc@gmail.com](mailto:waliiftrsc@gmail.com) or call 7071.
