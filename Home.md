@@ -1,1 +1,1 @@
-Welcome to the Waliif-Rider-Account-Deletion wiki!
+Welcome to the Waliif Ride Account Deletion Informaton.
