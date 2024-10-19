@@ -1,5 +1,9 @@
 # Waliif Rider - Request to Delete Your Account and Data
 
+## Overview
+
+Welcome to the **Waliif Rider** account and data deletion guide. We prioritize your privacy and make it easy for you to manage your data. If you want to delete your Waliif Rider account and associated data, please follow the steps outlined below.
+
 If you would like to request that your Waliif Rider account and associated data be deleted, please follow these steps:
 
 ## Steps for Requesting Account Deletion
