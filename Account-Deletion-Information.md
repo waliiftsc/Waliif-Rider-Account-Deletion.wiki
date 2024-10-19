@@ -1,4 +1,4 @@
-# Request to Delete Your Account and Data - Waliif Rider
+# Waliif Rider - Request to Delete Your Account and Data
 
 If you would like to request that your Waliif Rider account and associated data be deleted, please follow these steps:
 
