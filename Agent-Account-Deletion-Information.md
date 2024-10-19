@@ -11,7 +11,7 @@ Welcome to the **Waliif Agent** account and data deletion guide. We prioritize y
 
 ### Step 2: Navigate to the Menu
 - Open the side menu in the app.
-- Select **"Delete Account"** from the options.
+- Select **"Delete My Account"** from the options.
 
 ### Step 3: Review Data to Be Removed
 - A list of data that will be permanently removed upon account deletion will be displayed.
