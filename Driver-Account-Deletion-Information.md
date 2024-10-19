@@ -21,7 +21,7 @@ Welcome to the **Waliif Driver** account and data deletion guide. We prioritize 
 - Tap on the **"Delete My Account"** button to initiate the deletion process.
 
 ### Step 5: Confirm Account Deletion
-- Confirm the deletion by pressing the **"Delete Permanently"** button.
+- Confirm the deletion by pressing the **"Delete"** button.
 - **Note:** This action is irreversible, and all associated data will be permanently removed.
 
 ## Data That Will Be Removed
